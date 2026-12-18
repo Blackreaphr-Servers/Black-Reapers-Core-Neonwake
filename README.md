@@ -10,6 +10,8 @@
 
 **[Download Neonwake 0.2.0-dev for Windows x64](https://github.com/Blackreaphr-Servers/Black-Reapers-Core-Neonwake/releases/download/v0.2.0-dev/Neonwake-0.2.0-dev-Windows-x64.zip)** · [Release notes](https://github.com/Blackreaphr-Servers/Black-Reapers-Core-Neonwake/releases/tag/v0.2.0-dev) · [SHA-256 checksum](SHA256SUMS.txt)
 
+> The Windows ZIP contains the server and source. It includes no game launcher or .exe file and requires no antivirus exclusions. Verify the ZIP against SHA256SUMS.txt before extraction. If security software flags a file, stop and report the filename, detection name and release version. Keep connection files and account data private.
+
 Choose the **Windows x64 ZIP** under Assets. It includes the compiled server and C# source. GitHub’s automatic source archives contain the repository documentation. This page includes the latest in-game test results and login instructions, added after the tested ZIP was built.
 
 ## What you must supply yourself
